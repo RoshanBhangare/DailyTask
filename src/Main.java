@@ -2,7 +2,7 @@ import java.util.*;
 
 public class Main{
     public static void main(String []args){
-        //sum of array element
+        //Count of add/even number
         int arr[] = {1, 2, 3, 4, 5, 6, 7};
 
         int n = arr.length;
@@ -18,3 +18,5 @@ public class Main{
     }
 
 }
+
+
