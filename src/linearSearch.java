@@ -9,7 +9,7 @@ public class linearSearch {
 
         for(int i = 0; i < arr.length; i++ ){
             if (arr [i] == target){
-                 IO.println(i); // i = return index, arr[i] = give the present target value
+                 IO.println("index is :"+i); // i = return index, arr[i] = give the present target value
             }
 
         }
